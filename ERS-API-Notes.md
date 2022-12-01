@@ -1,43 +1,43 @@
 ## Functions
-Register()
+- Register()
 	- check if email address exists in db
 	- regex on email for string+@+domain
 	- regex on pw for 12 char, digit 0-9, special char
 	- create employee object with input data (FName, LName, email, pw)
 	- write employee to db
-Login()
+- Login()
 	- check if email + password combo exists in db
-SubmitTicket()
+- SubmitTicket()
 	- create Expense Report obj with user inputed Type, Amount, and Description
 		- User is Employee Creator
 	- add to ER queue
 	- write ticket to db
-ApproveReject()
+- ApproveReject()
 	- check if employee IsManager
 	- check if ER status is "pending"
 		- change status to approved or rejected
 	- remove from queue
-ViewQueue()
+- ViewQueue()
 	- check if manager
 		- can view whole queue
 	- if not
 		- can view ERs matching employee calling
 			- filter by status
-ChangeToManager()
+- ChangeToManager()
 	- if manager
 		- if employee to be changed not a manager
 			- change other employee to manager
-ChangeToEmployee()
+- ChangeToEmployee()
 	- if manager
 		- if employee to be changed is manager
 			- change other manager to employee
-ChangeInfo(string firstName)
+- ChangeInfo(string firstName)
 	FName = firstName
-ChangeInfo(string lastName)
+- ChangeInfo(string lastName)
 	LName = lastName
-ChangeInfo(string newEmail)
+- ChangeInfo(string newEmail)
 	Email = newEmail
-ChangeInfo(string pw)
+- ChangeInfo(string pw)
 	Password = pw
 
 ## Tests
